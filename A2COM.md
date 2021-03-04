@@ -1,2 +1,1 @@
 A2COM est une boîte de communication/vente de sites web qui a pour principale activité la vente de sites web ainsi que leurs référencements et maintenances. Afin d’avoir une vue globale sur leurs projets en cours, suspendus et terminés. La société utilise un Excel contenant plusieurs pages différentes reprenant la plupart des informations sur leurs projets.
-![](https://a2com.be/)
